@@ -1,16 +1,20 @@
-## Hi there 👋
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Vedansh Singh</h1>
 
-<!--
-**vedanshsinghyadav/vedanshsinghyadav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-Here are some ideas to get you started:
+<br />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- Building full-stack web applications and exploring backend systems & cloud infrastructure.
+
+---
+
+### 3D Contribution Graph
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Vedansh Singh's 3D Contribution Graph" width="100%" />
+</p>
+
+---
+
+### Connect
+[LinkedIn](https://www.linkedin.com/in/your-handle) · [Email](mailto:you@example.com)
